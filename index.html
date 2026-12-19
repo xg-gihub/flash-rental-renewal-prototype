@@ -1572,9 +1572,10 @@
     .phone-shell{height:830px;min-height:830px}
     .review-demo-actions{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.review-demo-actions button{font-size:11px;padding:5px 7px}.review-demo-actions button:disabled{opacity:.5;cursor:default}
     .cumulative-line{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:5px 0 3px;color:#6b7280;font-size:12px;line-height:1.5}.cumulative-line[hidden]{display:none}.cumulative-line strong{font-weight:500;color:#334155}.cumulative-line button,.record-order-link button{border:0;background:none;color:#1677ff;font:inherit;padding:0;white-space:nowrap;cursor:pointer}
-    .calculation-mask{position:absolute;inset:0;background:rgba(15,23,42,.36);z-index:40;display:flex;align-items:center;justify-content:center;padding:16px}.calculation-mask[hidden]{display:none}.calculation-panel{background:white;width:100%;border-radius:8px;color:#334155;font-size:13px;overflow:hidden;max-height:88%;display:flex;flex-direction:column}.calculation-head{display:flex;justify-content:space-between;align-items:center;padding:18px 16px;border-bottom:1px solid #edf0f3}.calculation-head h2{font-size:16px;margin:0}.calculation-head button{border:0;background:none;color:#94a3b8;font-size:22px;cursor:pointer}.calculation-body{padding:14px 16px;overflow:auto}.calc-row{display:flex;justify-content:space-between;gap:12px;padding:9px 0}.calc-note{font-size:11px;line-height:1.6;color:#94a3b8;margin-top:3px}.calc-total{border-top:1px solid #e5e7eb;padding-top:13px;margin-top:8px;display:flex;justify-content:space-between;font-weight:600}.calc-explain{margin-top:12px;background:#f6f8fa;border:1px solid #edf0f3;border-radius:4px;padding:10px;font-size:12px;line-height:1.7}.calc-date{font-size:12px;margin:12px 0}.calculation-footer{display:flex;justify-content:flex-end;padding:12px 16px;border-top:1px solid #edf0f3}.calculation-footer button{background:var(--brand-green);color:#fff;border:0;border-radius:5px;padding:8px 18px;font:inherit;cursor:pointer}
-    .record-state{padding:0 0 10px;font-size:12px;color:#6b7280;border-bottom:1px solid #f0f2f5;margin-bottom:5px}.record-order-link{font-size:12px;margin-top:12px;text-align:right}.record-empty{text-align:center;padding:60px 10px;color:#94a3b8;font-size:13px}
+    .calculation-mask{position:absolute;inset:0;background:rgba(15,23,42,.36);z-index:40;display:flex;align-items:center;justify-content:center;padding:16px}.calculation-mask[hidden]{display:none}.calculation-panel{background:white;width:100%;border-radius:8px;color:#334155;font-size:13px;overflow:hidden;max-height:88%;display:flex;flex-direction:column}.calculation-head{display:flex;justify-content:space-between;align-items:center;padding:18px 16px;border-bottom:1px solid #edf0f3}.calculation-head h2{font-size:16px;margin:0}.calculation-head button{border:0;background:none;color:#94a3b8;font-size:22px;cursor:pointer}.calculation-body{padding:14px 16px;overflow:auto}.calc-row{display:flex;justify-content:space-between;gap:12px;padding:9px 0}.calc-note{font-size:11px;line-height:1.6;color:#94a3b8;margin-top:3px}.calc-total{border-top:1px solid #e5e7eb;padding-top:13px;margin-top:8px;display:flex;justify-content:space-between;font-weight:600}.calc-date{font-size:12px;margin:12px 0}.calculation-footer{display:flex;justify-content:flex-end;padding:12px 16px;border-top:1px solid #edf0f3}.calculation-footer button{background:var(--brand-green);color:#fff;border:0;border-radius:5px;padding:8px 18px;font:inherit;cursor:pointer}
+    .record-order-link{font-size:12px;margin-top:12px;text-align:right}.record-empty{text-align:center;padding:60px 10px;color:#94a3b8;font-size:13px}
     @media(max-width:1080px){.rail-footer-tip{display:block;margin-top:12px}.rail-footer-tip>strong,.rail-footer-tip{font-size:11px}.left-rail{padding-bottom:12px}}
+    .calculation-panel{max-width:300px;font-size:12px;max-height:75%}.calculation-head{padding:12px}.calculation-head h2{font-size:14px}.calculation-head button{font-size:20px}.calculation-body{padding:8px 12px 12px}.calc-row{padding:7px 0}.calc-total{margin-top:6px;padding-top:10px}.calculation-footer{padding:10px 12px}.calculation-footer button{padding:6px 14px}.calc-policy-note{font-size:11px;color:#64748b;line-height:1.6;margin-top:10px}
   </style>
 </head>
 <body>
@@ -1585,7 +1586,7 @@
       <div class="brand-mark" aria-hidden="true">雕</div>
       <div class="header-title-group">
         <h1 class="header-title">雕马闪租 · 小程序主动续租原型与 PRD</h1>
-        <span class="header-badge">V4 · 累计租期评审版</span>
+        <span class="header-badge">V4.1 · 累计租期评审版</span>
       </div>
     </div>
     <div class="header-right">
@@ -2223,7 +2224,7 @@
         els.navRecordCount.textContent = String(state.records.length);
         els.recordListContainer.innerHTML = state.records.length ? state.records.map(rec => `
           <div class="record-card ${rec.isNew ? 'highlight-new' : ''}">
-            <div class="record-state">${rec.isSplitOrder ? (rec.status === 'generated' ? '已生成续租订单' : '已支付，待生成续租订单') : '已支付 · 原订单追加续租'}</div>
+
             <div class="record-body-row"><span>续租时长</span><span class="val">${durationLabel(rec.days)}</span></div>
             <div class="record-body-row"><span>续租租期</span><span class="val">${rec.startDate} ~ ${rec.endDate}</span></div>
             <div class="record-body-row"><span>续租总费用</span><span class="val price">¥${rec.fee}</span></div>
@@ -2412,14 +2413,14 @@
       }
 
       function getRecordsPagePrdHtml() {
-        return '<div class="prd-section"><div class="prd-section-title">续租记录</div><p>按发起顺序展示本订单有效记录：时长、约定起止日、支付金额、发起时间。普通追加为“已支付 · 原订单追加续租”；触发新单且支付成功为“已支付，待生成续租订单”，附计划生成日；实际生成后为“已生成续租订单”，才出现查看入口。空状态为暂无续租记录。</p><p>新单时长、金额、日期均使用付款时快照；切换选择不改变记录。取消支付不新增记录；一次模拟支付只消费一次，避免重复累计。新单未生成不提供虚假订单详情。</p><p>点击外层“模拟生成新单”使待生成记录更新为已生成，同时原单完结；这是服务事件演示。新单详情只读，关闭回到原记录，返回按钮可回主动续租页。生产中生成失败不得标为已生成。</p></div>';
+        return '<div class="prd-section"><div class="prd-section-title">续租记录</div><p>按发起顺序展示本订单有效记录：时长、约定起止日、支付金额、发起时间。卡片顶部不展示已支付、原订单追加续租等状态文案。待生成新单时保留卡片底部的计划生成日；实际生成后才出现查看入口，内部状态继续用于交互判断。空状态为暂无续租记录。</p><p>新单时长、金额、日期均使用付款时快照；切换选择不改变记录。取消支付不新增记录；一次模拟支付只消费一次，避免重复累计。新单未生成不提供虚假订单详情。</p><p>点击外层“模拟生成新单”使待生成记录更新为已生成，同时原单完结；这是服务事件演示。新单详情只读，关闭回到原记录，返回按钮可回主动续租页。生产中生成失败不得标为已生成。</p></div>';
       }
 
       function renderPrdPanel() {
         if (state.activeDialog) {
           els.prdPanelTitle.textContent = state.activeDialog === 'calculation' ? '租期累计说明 PRD' : state.activeDialog === 'order' ? '续租订单 PRD' : '跨界规则待确认';
           els.prdViewBadge.textContent = '弹窗 PRD'; els.prdViewBadge.className = 'prd-view-badge modal';
-          els.prdContent.innerHTML = state.activeDialog === 'calculation' ? '<div class="prd-section"><div class="prd-section-title">累计构成</div><p>仅展示当前订单原租期、去重后的已生效续租、本次选择和合计。历史明细可滚动；它是约定租期，不是已使用天数。关闭按钮、我知道了、遮罩或Escape均关闭并恢复焦点。待生成或已生成新单的记录不重复累计到原单。</p></div>' : state.activeDialog === 'order' ? '<div class="prd-section"><div class="prd-section-title">已生成续租订单</div><p>仅在新单实际生成后允许查看。只读展示本次续租时长、约定起止日期和模拟支付金额，不对接真实订单。原单完结后不在该入口继续付款，新单再续租的累计起点仍待确认。</p></div>' : '<div class="prd-section"><div class="prd-section-title">跨界但原单未满90天</div><p>累计超过90天仍显示提醒；不足90天的剩余天数如何分配尚未确认，因此只允许查看累计说明，不模拟未确认的账单或拆分结果。可用原60天＋历史30天＋本次20天演示已确认流程。</p></div>';
+          els.prdContent.innerHTML = state.activeDialog === 'calculation' ? '<div class="prd-section"><div class="prd-section-title">累计构成</div><p>采用窄版紧凑弹窗，仅展示当前订单原租期、去重后的已生效续租、本次选择和合计，不重复展示公式和新单提示。历史明细可滚动；它是约定租期，不是已使用天数。关闭按钮、我知道了、遮罩或Escape均关闭并恢复焦点。待生成或已生成新单的记录不重复累计到原单。</p></div>' : state.activeDialog === 'order' ? '<div class="prd-section"><div class="prd-section-title">已生成续租订单</div><p>仅在新单实际生成后允许查看。只读展示本次续租时长、约定起止日期和模拟支付金额，不对接真实订单。原单完结后不在该入口继续付款，新单再续租的累计起点仍待确认。</p></div>' : '<div class="prd-section"><div class="prd-section-title">跨界但原单未满90天</div><p>累计超过90天仍显示提醒；不足90天的剩余天数如何分配尚未确认，因此只允许查看累计说明，不模拟未确认的账单或拆分结果。可用原60天＋历史30天＋本次20天演示已确认流程。</p></div>';
         } else if (state.isPaySheetOpen) {
           els.prdPanelTitle.textContent = '支付宝收银台 PRD';
           els.prdViewBadge.textContent = '收银台 PRD';
@@ -2452,7 +2453,7 @@
           body.innerHTML = '<div class="calc-row"><span>订单状态</span><strong>已生成续租订单</strong></div><div class="calc-row"><span>续租时长</span><strong>'+durationLabel(r.days)+'</strong></div><div class="calc-date">'+r.startDate+' ～ '+r.endDate+'</div><div class="calc-row"><span>续租金额</span><strong>¥'+r.fee+'</strong></div><p class="calc-note">来自原订单的本次续租，仅演示订单服务创建成功后的只读结果。</p>';
         } else {
           const quote = buildQuote(), rows = effectiveRenewals();
-          body.innerHTML = '<div class="calc-row"><span>原订单租期</span><strong>'+state.originalDays+'天</strong></div><div class="calc-row"><span>已生效续租（'+rows.length+'次）</span><strong>'+quote.historyDays+'天</strong></div>' + rows.map(r => '<div class="calc-note">'+r.startDate+' ～ '+r.endDate+' · 续租'+durationLabel(r.days)+'</div>').join('') + '<div class="calc-row"><span>本次续租</span><strong>'+quote.days+'天</strong></div><div class="calc-total"><span>续租后本订单累计</span><strong>'+quote.totalDays+'天</strong></div><div class="calc-explain">'+state.originalDays+'天＋'+quote.historyDays+'天＋'+quote.days+'天＝'+quote.totalDays+'天<br>'+ (kind === 'policy' ? '累计已超过90天；剩余天数如何分配尚待确认，本演示不提交该场景。可使用原60天＋历史30天＋本次20天验证已确认流程。' : quote.isSplitOrder ? '已超过90天，将按页面提示生成新续租订单。' : '未超过90天，本次追加至原订单。') + '</div><p class="calc-note" style="margin-top:12px">按本订单约定租期累计，包含已生效续租；不是已实际使用的天数。</p>';
+          body.innerHTML = '<div class="calc-row"><span>原订单租期</span><strong>'+state.originalDays+'天</strong></div><div class="calc-row"><span>已生效续租（'+rows.length+'次）</span><strong>'+quote.historyDays+'天</strong></div>' + rows.map(r => '<div class="calc-note">'+r.startDate+' ～ '+r.endDate+' · 续租'+durationLabel(r.days)+'</div>').join('') + '<div class="calc-row"><span>本次续租</span><strong>'+quote.days+'天</strong></div><div class="calc-total"><span>续租后本订单累计</span><strong>'+quote.totalDays+'天</strong></div>' + (kind === 'policy' ? '<p class="calc-policy-note">剩余天数的分配方式待确认，本演示暂不提交该场景。</p>' : '');
         }
         dialog.hidden = false; renderPrdPanel(); document.getElementById('btnCloseCalculation').focus();
       }
