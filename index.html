@@ -1576,7 +1576,46 @@
     .record-order-link{font-size:12px;margin-top:12px;text-align:right}.record-empty{text-align:center;padding:60px 10px;color:#94a3b8;font-size:13px}
     @media(max-width:1080px){.rail-footer-tip{display:block;margin-top:12px}.rail-footer-tip>strong,.rail-footer-tip{font-size:11px}.left-rail{padding-bottom:12px}}
     .calculation-panel{max-width:300px;font-size:12px;max-height:75%}.calculation-head{padding:12px}.calculation-head h2{font-size:14px}.calculation-head button{font-size:20px}.calculation-body{padding:8px 12px 12px}.calc-row{padding:7px 0}.calc-total{margin-top:6px;padding-top:10px}.calculation-footer{padding:10px 12px}.calculation-footer button{padding:6px 14px}.calc-policy-note{font-size:11px;color:#64748b;line-height:1.6;margin-top:10px}
-  </style>
+  
+    .scenario-block{margin:20px 0 12px;padding-top:14px;border-top:1px solid #edf1f5}
+    .scenario-block h2{font-size:13px;color:#334155;margin:0 0 8px}
+    .sample-pick{display:block;width:100%;padding:7px 9px;margin:3px 0;border:1px solid transparent;border-radius:6px;background:white;color:#334155;font-size:12px;text-align:left;cursor:pointer}
+    .sample-pick:hover{background:#f1f5f9}.sample-pick[aria-pressed=true]{background:#ecfdf5;color:#066747;border-color:#a7f3d0}
+    .sample-pick small{display:block;color:#64748b;font-size:11px;margin-top:2px}
+    .period-pair{display:flex;gap:8px;font-size:11px;color:#475569;margin-top:14px}
+    .period-pair label{flex:1}.period-pair select{display:block;margin-top:4px;width:100%}
+    .sim-note{color:#64748b;font-size:11px;line-height:1.6;margin:6px 0}
+    #smallSample{display:none}.rail-footer-tip{font-size:11px;padding:9px}.review-demo-actions{margin:8px 0}
+    .live-result{padding:11px 13px;border:1px solid #b8e5d4;border-radius:8px;background:#f1fbf6;font-size:12px;line-height:1.8;margin-bottom:17px}
+    .live-result>div{display:flex;justify-content:space-between;color:#146649;margin-bottom:4px}.live-result b{font-size:14px}.live-result small{font-size:12px;color:#446355;display:block;padding-top:6px;margin-top:6px;border-top:1px solid #d3ebdf}
+    .live-result.blocked{background:#fff6ee;border-color:#fed7aa}.live-result.blocked div,.live-result.blocked small{color:#ad430a}
+    .rule-grid td,.rule-grid th{padding:8px 5px;vertical-align:middle;text-align:center;font-size:12px}
+    .rule-grid tr.picked td{background:#e7f8ef;color:#0a7046;font-weight:600}.rule-grid th{white-space:normal}
+    .rule-grid button{background:transparent;border:none;color:#1467bd;cursor:pointer;font:inherit;text-decoration:underline;text-underline-offset:3px}
+    .rule-intro{font-size:12px;line-height:1.7;margin:8px 0;color:#526277}.rule-grid td{white-space:nowrap}
+    .rule-grid td:last-child{white-space:normal}.rule-grid .picked button{color:#0a7046}
+    .prd-content .prd-section{margin-bottom:18px}.prd-content .prd-section p{line-height:1.7}
+    .calc-sign{font-size:12px;line-height:1.7;background:#f4f8fd;padding:9px 10px;border-radius:5px;color:#41566e}
+    .tier-btn:disabled{cursor:default}.rules-split-warning.visible{line-height:1.55}
+    @media(min-width:1081px){.prd-panel:not(.collapsed){max-width:calc(100vw - 638px)}}
+    @media(max-width:1190px){.header-title{font-size:14px}.header-right{gap:6px}.header-badge{font-size:11px}}
+    @media(max-width:1080px){
+      .left-rail>.rail-group-title,#sampleList,.scenario-block h2,.scenario-block .sim-note{display:none}
+      .scenario-block{margin:7px 0 0;padding-top:6px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+      #smallSample{display:block;width:156px;max-width:100%}.period-pair,.review-demo-actions{margin:0}
+      .period-pair label{display:flex;gap:5px;align-items:center;white-space:nowrap}.period-pair select{width:66px;margin:0}
+      .prd-panel:not(.collapsed){overflow:visible}.stage-topbar{padding:0 12px}
+    }
+    @media(max-width:600px){.review-header{position:relative;gap:8px}.header-title-group{flex-wrap:wrap}.header-title{font-size:13px;white-space:normal}.header-right>.scenario-label:first-child{display:none}
+      .left-rail{padding:8px 12px}.rail-item{padding:6px 9px}.review-term-select{font-size:11px}.stage-status-pill{font-size:10px}
+      .prd-content{padding:12px}.rule-grid td,.rule-grid th{font-size:11px;padding:7px 3px}
+      .period-pair label{flex-direction:column;gap:1px}.breadcrumb{gap:3px;font-size:11px}.review-demo-actions{margin-left:auto}
+    }
+
+    .term-pair{display:inline-flex;align-items:center;gap:5px}
+    @media(max-width:600px){.rail-footer-tip{display:none}.review-header{gap:5px}.header-title-group{gap:5px}.review-demo-actions{margin-left:0}.period-pair label{flex-direction:row;gap:4px}.scenario-block{justify-content:space-between}.period-pair{flex-wrap:wrap}#smallSample{width:145px}.header-right{gap:5px 8px}}
+    @media(min-width:1081px) and (max-height:960px){.stage-canvas{padding-top:12px;padding-bottom:12px}.phone-shell{min-height:680px;height:clamp(680px,calc(100vh - 124px),830px)}}
+</style>
 </head>
 <body>
 
@@ -1586,7 +1625,7 @@
       <div class="brand-mark" aria-hidden="true">雕</div>
       <div class="header-title-group">
         <h1 class="header-title">雕马闪租 · 小程序主动续租原型与 PRD</h1>
-        <span class="header-badge">V4.1 · 累计租期评审版</span>
+        <span class="header-badge">V5 · 90 天与 36 期</span>
       </div>
     </div>
     <div class="header-right">
@@ -1599,13 +1638,13 @@
           无配置档位
         </button>
       </div>
-      <label class="scenario-label" for="originalTermSelect">原租期</label>
+      <div class="term-pair"><label class="scenario-label" for="originalTermSelect">原租期</label>
       <select id="originalTermSelect" class="review-term-select" aria-label="模拟订单原租期">
-        <option value="30">30天 / 1月</option><option value="60" selected>60天 / 2月</option>
+        <option value="30">30天 / 1月</option><option value="36">36天</option><option value="60" selected>60天 / 2月</option>
         <option value="90">90天 / 3月</option><option value="180">180天 / 6月</option>
-      </select>
-      <label class="scenario-label" for="historyTermSelect">历史续租</label>
-      <select id="historyTermSelect" class="review-term-select"><option value="0">未续租</option><option value="30" selected>已生效1月</option><option value="20">已生效20天</option></select>
+      </select></div>
+      <div class="term-pair"><label class="scenario-label" for="historyTermSelect">历史续租</label>
+      <select id="historyTermSelect" class="review-term-select"><option value="0">未续租</option><option value="30" selected>已生效1月</option><option value="20">已生效20天</option></select></div>
       <button type="button" class="prd-toggle-btn" id="headerPrdToggleBtn">收起 PRD</button>
     </div>
   </header>
@@ -1635,17 +1674,18 @@
         </button>
       </nav>
 
-      <div class="rail-footer-tip">
+      <section class="scenario-block" aria-label="续租场景">
+        <h2>典型业务场景</h2>
+        <div id="sampleList"></div>
+        <select id="smallSample" class="review-term-select" aria-label="切换典型业务场景"><option value="" disabled>选择典型场景</option></select>
+        <div class="period-pair">
+          <label>初始总期数<select id="beforePeriods" class="review-term-select"></select></label>
+          <label>本次新增<select id="addedPeriods" class="review-term-select"></select></label>
+        </div>
+        <p class="sim-note" id="periodHint"></p>
         <div class="review-demo-actions"><button type="button" class="prd-toggle-btn" id="btnGenerateOrder" disabled>模拟生成新单</button><button type="button" class="prd-toggle-btn" id="btnResetOrder">重置演示</button></div>
-        <strong>评审操作提示</strong>
-        • 顶部可切换“有/无配置档位”测试兜底态。<br />
-        • 不足1月按天选择，满1月按月选择（演示按30天/月）。<br />
-        • 默认：原租60天＋已续30天＋本次20天＝110天，触发新单提醒。<br />
-        • 历史续租选“未续租”，选1月＝90天不提醒；付款后再续20天即可连续验证。<br />
-        • “模拟生成新单”演示生成前后状态，重置清空本轮演示记录。<br />
-        • 点击“确认续租”直接调起支付页，右侧自动切换为支付页专属 PRD。<br />
-        • 拖动中间分割线可调宽，双击复位。
-      </div>
+      </section>
+      <div class="rail-footer-tip"><strong>评审操作</strong>选择场景重置本轮记录。可单独调整本次新增期数。新单需先模拟签约，再模拟支付。支付成功后点击「模拟生成新单」查看结果。</div>
     </aside>
 
     <!-- 3. 中间可交互产品页 -->
@@ -1780,7 +1820,7 @@
                 <span class="form-label">租期</span>
                 <span class="form-value period-single-line" id="renewalPeriodText">2027-01-01 ~ 2027-01-20 (共20天)</span>
               </div>
-              <div class="cumulative-line" id="cumulativeLine"><span>续租后本订单累计 <strong id="cumulativeDaysText">110天</strong></span><button type="button" id="btnCalculation">计算说明</button></div>
+              <div class="cumulative-line" id="cumulativeLine"><span>续租后累计租期 <strong id="cumulativeDaysText">110天</strong></span><button type="button" id="btnCalculation">计算说明</button></div>
             </div>
 
             <!-- 规则说明区 -->
@@ -1788,7 +1828,7 @@
               <p>*续租租金计算规则：（原始订单总租金/原始订单租期总天数）* 续租天数</p>
               <p>*续租期间不享受相关订单的增值服务。</p>
               <p class="rules-split-warning" id="rulesSplitWarning" role="status" aria-live="polite">
-                *温馨提示：续租成功后，系统会在2026-12-02自动创建一笔新的续租订单，同时老订单会自动完结。
+                
               </p>
               
             </div>
@@ -1943,7 +1983,7 @@
       const MAX_DAYS = 365; // 沿用原型的单次续租上限
       const DAYS_PER_MONTH = 30; // 【假设】待确认自然月或固定30天月
       const MAX_MONTHS = Math.floor(MAX_DAYS / DAYS_PER_MONTH);
-      const SPLIT_THRESHOLD_DAYS = 90; // 原租期 + 本次续租 > 90天
+      const SPLIT_THRESHOLD_DAYS = 90; // 含有效展期的订单天数上限
       const DEFAULT_PRD_WIDTH = 440;
       const STORAGE_KEY_PRD_WIDTH = 'dm_renewal_prd_width_v1';
 
@@ -2091,26 +2131,79 @@
       }
       function effectiveHistoryDays() { return effectiveRenewals().reduce((sum, r) => sum + r.days, 0); }
       function currentStartDate() { return addDaysInclusive(START_DATE_STR, effectiveHistoryDays() + 1); }
-      function requiresNewOrder(days) { return Number.isInteger(days) && days > 0 && state.originalDays + effectiveHistoryDays() + days > SPLIT_THRESHOLD_DAYS; }
+      // 期数是服务端租期计划的独立输入，不能按天数或支付次数换算。
+      const $ = id => document.getElementById(id);
+      const presets = [
+        ['普通展期',60,0,2,30],
+        ['刚好达到双上限',60,20,35,10],
+        ['跨过 90 天',60,20,35,20],
+        ['短租达到第 37 期',36,0,36,1],
+        ['已满 90 天再续',60,30,3,1],
+        ['同时超过两项上限',60,30,36,7]
+      ];
+      const periodLimit = 36;
+      const options = (max,selected) => Array.from({length:max},(_,i)=>'<option value="'+(i+1)+'" '+(i+1===selected?'selected':'')+'>'+(i+1)+'期</option>').join('');
+      $('beforePeriods').innerHTML = options(36,3);
+      $('addedPeriods').innerHTML = options(37,1);
+      const beforePeriods = () => Number($('beforePeriods').value) + effectiveRenewals().reduce((n,r)=>n+(r.addPeriods||0),0);
+      function decide(total,periods,add){
+        const long=total>SPLIT_THRESHOLD_DAYS, over=periods>periodLimit;
+        return {long,over,isSplitOrder:long||over,blocked:add>periodLimit,
+          reason:long&&over?'超过 90 天和 36 期':long?'超过 90 天':over?'超过 36 期':'未超过两项上限'};
+      }
       function pendingNewOrder() { return state.records.find(r => r.isSplitOrder && r.status === 'pending'); }
       function buildQuote() {
-        const days = state.validDays, historyDays = effectiveHistoryDays(), beforeDays = state.originalDays + historyDays;
-        const startDate = currentStartDate();
-        return { days, originalDays:state.originalDays, historyDays, beforeDays, totalDays:beforeDays + days,
-          startDate, endDate:addDaysInclusive(startDate, days), fee:calcFee(days), isSplitOrder:requiresNewOrder(days),
-          policyPending:beforeDays < SPLIT_THRESHOLD_DAYS && beforeDays + days > SPLIT_THRESHOLD_DAYS,
-          signature:JSON.stringify([state.originalDays, historyDays, startDate, days]) };
+        const days=state.validDays, historyDays=effectiveHistoryDays(), beforeDays=state.originalDays+historyDays;
+        const startDate=currentStartDate(), totalDays=beforeDays+days, priorPeriods=beforePeriods();
+        const addPeriods=Number($('addedPeriods').value),totalPeriods=priorPeriods+addPeriods;
+        return {days,originalDays:state.originalDays,historyDays,beforeDays,totalDays,priorPeriods,addPeriods,totalPeriods,
+          ...decide(totalDays,totalPeriods,addPeriods),startDate,endDate:addDaysInclusive(startDate,days),fee:calcFee(days),
+          signature:JSON.stringify([state.originalDays,historyDays,priorPeriods,addPeriods,startDate,days])};
       }
-      function resetOrderScenario() {
+      function selectSample(i){
+        const [,original,history,prior,days]=presets[i];
+        $('originalTermSelect').value=String(original);
+        $('historyTermSelect').value=String(history);
+        $('beforePeriods').value=String(prior);
+        $('addedPeriods').value='1';
+        resetOrderScenario(days);
+        if(innerWidth<=1080)$('breadcrumb').scrollIntoView({block:'center'});else document.querySelector('.stage-canvas').scrollTop=0;
+      }
+      function resetOrderScenario(initialDays=20) {
+        if(!Number.isInteger(initialDays))initialDays=20;
         clearTimeout(toastTimer); els.phoneToast.classList.remove('visible');
+        state.originalDays=Number(els.originalTermSelect.value);
+        state.initialDays=initialDays;
         state.records = []; state.orderClosed = false; state.quote = null; state.nextRecord = 1;
-        const days = Number(document.getElementById('historyTermSelect').value);
-        if (days) state.records.push({id:'seed-'+days, days, status:'effective', isSplitOrder:false, startDate:START_DATE_STR,
+        const days = Number($('historyTermSelect').value);
+        // 初始期数已含场景中选定的历史展期，只累计本轮支付成功的追加。
+        if (days) state.records.push({id:'seed-'+days, days, addPeriods:0, status:'effective', isSplitOrder:false, startDate:START_DATE_STR,
           endDate:addDaysInclusive(START_DATE_STR,days), fee:calcFee(days), createdAt:'2026-11-30 10:20:00', isNew:false});
-        state.selectedMode = 'custom'; state.customInputRaw = '20'; state.customUnit = 'day'; state.customValues = {day:'20',month:''};
-        els.customDaysInput.value = '20'; closePaySheet(false); closeCalculation(false); renderRenewalPage(); renderRecordsPage(); renderPrdPanel();
+        state.selectedMode='custom';state.customUnit=initialDays>=30?'month':'day';
+        state.customInputRaw=String(initialDays>=30?initialDays/30:initialDays);
+        state.customValues={day:'',month:''};state.customValues[state.customUnit]=state.customInputRaw;
+        els.customDaysInput.value=state.customInputRaw;
+        switchPage('renewal');renderRenewalPage();renderRecordsPage();renderPrdPanel();els.pageRenewal.scrollTop=0;
       }
-
+      function updateVerdict(q) {
+        const result=!q?'等待选择':q.blocked?'新单自身超限':q.isSplitOrder?'创建续租订单':'原订单展期';
+        const status=state.orderClosed?'原订单已完结':pendingNewOrder()?'待生成续租订单':result;
+        els.stageScenarioPill.textContent=status;
+        const live=$('liveResult');
+        if(live){
+          live.innerHTML=q?'<div><b>'+status+'</b><span>'+(q.blocked?'请调整计划':q.isSplitOrder?'需重新签约':'沿用原单流程')+'</span></div>'+
+          '<p>预计累计租期　'+q.beforeDays+' ＋ '+q.days+' ＝ <strong>'+q.totalDays+' 天</strong></p>'+
+          '<p>若追加至原单　'+q.priorPeriods+' ＋ '+q.addPeriods+' ＝ <strong>'+q.totalPeriods+' 期</strong></p>'+
+          '<small>'+(q.blocked?'新单计划 '+q.addPeriods+' 期，单笔最多 36 期。':q.isSplitOrder?q.reason+'，本次 '+q.days+' 天整笔转入新单，新单独立计 '+q.addPeriods+' 期。':q.reason+'，本次租期计入原订单。')+'</small>':'请先输入有效的续租时长。';
+          live.classList.toggle('blocked',!!q?.blocked);
+        }
+        document.querySelectorAll('[data-rule]').forEach(row=>row.classList.toggle('picked',!!q&&!q.blocked&&Number(row.dataset.rule)===Number(q.long)*2+Number(q.over)));
+        const index=q?presets.findIndex(([,o,h,p,d])=>o+h===q.beforeDays&&p===q.priorPeriods&&d===q.days&&q.addPeriods===1):-1;
+        document.querySelectorAll('[data-sample]').forEach(btn=>btn.setAttribute('aria-pressed',String(index===Number(btn.dataset.sample))));
+        document.querySelectorAll('[data-row]').forEach(row=>row.classList.toggle('picked',index===Number(row.dataset.row)));
+        $('smallSample').value=index<0?'':String(index);
+        $('periodHint').textContent='当前原单共 '+beforePeriods()+' 期，含已生效展期。';
+      }
 
       function validateCustomInput(raw) {
         const trimmed = raw.trim();
@@ -2161,10 +2254,11 @@
         const isNoTiers = state.scenario === 'noTiers';
         els.btnScenarioWithTiers.classList.toggle('active', !isNoTiers);
         els.btnScenarioNoTiers.classList.toggle('active', isNoTiers);
-        els.stageScenarioPill.textContent = isNoTiers
-          ? '当前模拟：无配置档位（兜底仅自定义）'
-          : '当前模拟：有配置档位 · 原租期' + state.originalDays + '天';
-
+        const quote=state.validDays?buildQuote():null;
+        updateVerdict(quote);
+        const locked=!!pendingNewOrder()||state.orderClosed;
+        els.customDaysInput.disabled=locked;els.customUnitSelect.disabled=locked;$('addedPeriods').disabled=locked;
+        els.tierGrid.querySelectorAll('button').forEach(b=>b.disabled=locked);
         els.customDaysInput.placeholder = state.customUnit === 'month' ? '请输入1-' + MAX_MONTHS + '月' : '请输入1-29天';
         els.customUnitSelect.value = state.customUnit;
         els.customDaysInput.setAttribute('aria-invalid', String(Boolean(state.validationError && state.customInputRaw)));
@@ -2185,7 +2279,7 @@
           btn.classList.toggle('selected', isSelected);
         });
 
-        // 3. 自定义输入框展开与校验态 + 3期阈值判断
+        // 3. 自定义输入框展开与校验态 + 双上限判断
         const showCustom = state.selectedMode === 'custom' || isNoTiers;
         els.customInputWrap.classList.toggle('visible', showCustom);
 
@@ -2194,12 +2288,12 @@
         els.customInputError.textContent = showError ? state.validationError : '';
         els.customInputError.classList.toggle('visible', Boolean(showError));
 
-        const isSplitOrder = requiresNewOrder(state.validDays);
-        if (isSplitOrder) {
-          els.rulesSplitWarning.textContent = '*温馨提示：续租成功后，系统会在' + currentStartDate() + '自动创建一笔新的续租订单，同时老订单会自动完结。';
-        } else { els.rulesSplitWarning.textContent = ''; }
-        els.rulesSplitWarning.classList.toggle('visible', isSplitOrder);
-
+        const isSplitOrder=quote?.isSplitOrder;
+        els.rulesSplitWarning.textContent = !isSplitOrder?'':quote.blocked?
+          '本次续租计划超过单笔 36 期上限，请调整续租方案。':
+          state.orderClosed?'续租订单已生成，请在续租记录中查看。':pendingNewOrder()?'已支付，等待生成续租订单。':
+          '*温馨提示：本次续租将生成新的续租订单，需重新签约。新租期自'+quote.startDate+'开始，无需重新收货。';
+        els.rulesSplitWarning.classList.toggle('visible',!!isSplitOrder);
         // 4. 动态租期 & 底部汇总栏
         if (state.validDays) {
           const endStr = addDaysInclusive(currentStartDate(), state.validDays);
@@ -2208,13 +2302,13 @@
           els.renewalPeriodText.classList.remove('muted');
           els.bottomDaysText.textContent = `续租 ${durationLabel(state.validDays)}`;
           els.bottomPriceText.textContent = `¥${fee}`;
-          els.btnSubmitRenewal.disabled = Boolean(pendingNewOrder() || state.orderClosed);
-          els.btnSubmitRenewal.textContent = state.orderClosed ? '原订单已完结' : pendingNewOrder() ? '待生成续租订单' : '确认续租';
+          els.btnSubmitRenewal.disabled = locked || quote.blocked;
+          els.btnSubmitRenewal.textContent = quote.blocked ? '请调整续租方案' : state.orderClosed ? '原订单已完结' : pendingNewOrder() ? '待生成续租订单' : '确认续租';
         } else {
           els.renewalPeriodText.textContent = '-';
           els.renewalPeriodText.classList.add('muted');
           els.bottomDaysText.textContent = '请选择续租时长';
-          els.bottomPriceText.textContent = '¥0.00';
+          els.bottomPriceText.textContent = '¥0.00';els.btnSubmitRenewal.textContent='确认续租';
           els.btnSubmitRenewal.disabled = true;
         }
       }
@@ -2229,7 +2323,7 @@
             <div class="record-body-row"><span>续租租期</span><span class="val">${rec.startDate} ~ ${rec.endDate}</span></div>
             <div class="record-body-row"><span>续租总费用</span><span class="val price">¥${rec.fee}</span></div>
             <div class="record-body-row"><span>发起时间</span><span class="val">${rec.createdAt}</span></div>
-            ${rec.isSplitOrder && rec.status === 'pending' ? '<div class="record-split-note">将于'+rec.startDate+'生成新续租订单，原订单届时完结。</div>' : ''}
+            ${rec.isSplitOrder && rec.status === 'pending' ? '<div class="record-split-note">将于'+rec.startDate+'开始新租期，等待生成续租订单。</div>' : ''}
             ${rec.status === 'generated' ? '<div class="record-order-link"><button type="button" data-view-order="'+rec.id+'">查看续租订单 ›</button></div>' : ''}
           </div>`).join('') : '<div class="record-empty">暂无续租记录</div>';
       }
@@ -2293,10 +2387,11 @@
         }
       }
 
-      function openPaySheet() {
+      function openPaySheet(signedQuote = null) {
         if (!state.validDays || pendingNewOrder() || state.orderClosed) return;
         const quote = buildQuote();
-        if (quote.policyPending) { openCalculation('policy'); return; }
+        if(quote.blocked)return;
+        if(quote.isSplitOrder && signedQuote?.signature!==quote.signature){state.signing=quote;openCalculation('sign');return;}
         state.quote = quote;
         const fee = calcFee(state.validDays);
 
@@ -2322,18 +2417,32 @@
 
       // ================= 上下文 PRD 面板渲染 =================
       function getRenewalPagePrdHtml() {
-        return `<div class="prd-section"><div class="prd-section-title">1. 页面目标</div><div class="prd-goal-box">B2C手机等数码设备主动续租，按本订单累计判断90天。原租期＋历史已生效续租＋本次续租＞90天时提醒创建新单，等于90天不提醒。B2B合同账期不在本次范围。</div></div>
-        <div class="prd-section"><div class="prd-section-title">2. 字段与规则</div><div class="prd-table-wrap"><table class="prd-table"><thead><tr><th>字段</th><th>定义／交互</th></tr></thead><tbody>
-        <tr><td>商品缩略图、名称、规格</td><td>原订单手机示例资料，沿用现有展示。日租金沿用示例¥0.05/天，不代表市场价格。</td></tr>
-        <tr><td>开始时间</td><td>当前有效租期结束日＋1天；原始结束日为2026-12-01。每笔已生效续租成功后更新，不固定停留在首次续租日期。</td></tr>
-        <tr><td>选择续租时长</td><td>快捷档位3天、7天、15天、1月、2月及自定义。无档位展开自定义。天为1—29、月为1—12正整数，保留365天上限（完整月最多360天）。非法输入禁用提交并隐藏累计预测。</td></tr>
-        <tr><td>租期</td><td>开始日＋本次天数－1天，含首尾日，按实际起止日期展示。</td></tr>
-        <tr><td>续租后本订单累计</td><td>原租期＋本订单历史已生效续租＋本次。仅一行，不恢复原租期字段；点击计算说明查看构成和历史明细。</td></tr>
-        <tr><td>新单提醒</td><td>累计严格大于90天显示，保留原版温馨提示文案，位于租金计算规则、增值服务说明之后；日期采用本次开始日。</td></tr>
-        <tr><td>租金与确认</td><td>日租金×本次天数，四舍五入到分。有效选择可进入模拟支付；已支付待生成新单时禁用重复发起，原单完结后禁用此原单续租。实际并发与预定规则待服务端确认。</td></tr>
+        const matrix=[['≤ 90 天','≤ 36 期','原订单展期','沿用原单流程'],['≤ 90 天','＞ 36 期','创建续租订单','是'],['＞ 90 天','≤ 36 期','创建续租订单','是'],['＞ 90 天','＞ 36 期','创建续租订单','是']];
+        return `<div id="liveResult" aria-live="polite" class="live-result"></div>
+        <div class="prd-section"><div class="prd-section-title">1. 续租规则说明</div>
+        <p class="rule-intro">90 天划分长短租，36 期是单笔订单的期数上限。预计追加后超过任一上限，就创建关联续租订单（RELET）。两项同时超出也只创建一笔。</p>
+        <div class="prd-table-wrap"><table class="prd-table rule-grid"><thead><tr><th>累计租期</th><th>预计原单期数</th><th>处理方式</th><th>重新签约</th></tr></thead><tbody>
+        ${matrix.map((row,i)=>'<tr data-rule="'+i+'">'+row.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')}</tbody></table></div>
+        <p class="rule-intro">原单满 36 期仍可续租。新单获得独立订单号，关联首笔订单，期数单独起算。新旧订单期数不相加校验，单笔新单自身也不能超过 36 期。</p></div>
+        <div class="prd-section"><div class="prd-section-title">2. 典型业务场景</div>
+        <p class="rule-intro">点击处理结果载入示例，将重置本轮记录。各示例假设本次新增 1 期。绿色行对应当前选择。</p>
+        <div class="prd-table-wrap"><table class="prd-table rule-grid"><thead><tr><th>续租前<br>租期</th><th>续租前<br>期数</th><th>本次<br>续租</th><th>预计<br>租期</th><th>预计<br>期数</th><th>处理结果</th></tr></thead><tbody>
+        ${presets.map(([name,o,h,p,d],i)=>'<tr data-row="'+i+'"><td>'+(o+h)+'天</td><td>'+p+'期</td><td>'+d+'天</td><td>'+(o+h+d)+'天</td><td>'+(p+1)+'期</td><td><button data-sample="'+i+'" aria-label="演示'+name+'">'+(decide(o+h+d,p+1,1).isSplitOrder?'创建续租订单':'原订单展期')+'</button></td></tr>').join('')}
         </tbody></table></div></div>
-        <div class="prd-section"><div class="prd-section-title">3. 公式与边界</div><div class="formula-box">累计＝原租期＋Σ本订单有效续租天数＋本次天数<br>本次金额＝日租金×本次天数<br>续租开始日＝当前有效结束日＋1天<br>结束日＝开始日＋本次天数－1</div><ul class="prd-list"><li>原60天＋历史0天＋本次1月（30天）＝90天：不提醒；2026-12-02至12-31，¥1.50。</li><li>原60天＋历史30天＋本次20天＝110天：提醒；2027-01-01至01-20，¥1.00。</li><li>原60天＋历史30天＋本次1天＝91天：提醒，起止均为2027-01-01。</li><li>有效续租按唯一记录去重，计入完整约定展期，不是已使用天数。支付未成功、撤销记录及新单记录不计入原单有效追加。</li></ul></div>
-        <div class="prd-section"><div class="prd-section-title">4. 评审操作与异常</div><p>外层历史续租可选未续租、已生效1月或20天；更换原租期／历史场景会重置本轮记录。默认60＋30＋20。先选未续租，续租1月并付款，再选20天，可连续验证累计改变。模拟生成新单仅为评审控制，不是小程序业务按钮。重置恢复当前场景。</p><p>计算说明支持焦点、Escape关闭；PRD随弹窗更新。面板可收起重开，拖动或左右键调整、双击复位，宽度本浏览器保存；窄屏纵向排列。刷新恢复演示初始数据，不代表后端存储。</p><div class="tbd-box"><strong>待确认</strong>1月按固定30天演示，自然月口径仍待确认。累计不足90天但本次跨越90天（如80＋20），整笔新建或拆分未定：保留提醒，点击确认仅解释待确认边界，不生成未经确认的支付记录。新单以后再次续租从何处累计仍待确认。新单生成及原单完结时点沿用现有原型；真实服务须重校验累计、金额与日期，退款按租期实际撤销情况处理。</div></div>`;
+        <div class="prd-section"><div class="prd-section-title">3. 期数与履约</div>
+        <div class="formula-box">预计累计天数 ＝ 当前订单原租期 ＋ 历史有效展期 ＋ 本次天数<br>预计原单期数 ＝ 原单已有租期条目 ＋ 本次拟新增条目</div>
+        <p class="rule-intro">已有期数包含初始及历史展期条目。按支付宝租期列表计数，不能用天数、续租次数或已支付账单数代替。演示用「初始总期数」含预设历史，本轮展期付款成功才追加天数和期数。调整初始条件重置演示，修改本次新增期数仅更新试算。</p>
+        <p class="rule-intro">展期沿用原单流程。RELET 需重新签约，使用原设备，无需再次发货或调用确认收货，租期开始时支付宝自动推进至确认收货。新单期数按本次计划单独计算，选择新增 37 期可测试新单自身超限。</p></div>
+        <div class="prd-section"><div class="prd-section-title">4. 页面字段与计算</div><div class="prd-table-wrap"><table class="prd-table"><tbody>
+        <tr><td>商品</td><td>${document.querySelector('.product-thumb').outerHTML}个人用户手机租赁示例，沿用原单商品、规格和日租金 ¥0.05。</td></tr>
+        <tr><td>续租时长</td><td>有档位可选 3、7、15 天或 1、2 月。无档位仅自定义。按天限 1–29，按月限 1–12，单次最多 365 天。非法输入禁用提交。</td></tr>
+        <tr><td>租期</td><td>开始日＝当前有效租期结束日＋1 天。结束日＝开始日＋本次天数－1 天。按约定租期计算，历史有效展期按记录去重。计算说明展示累计构成。</td></tr>
+        <tr><td>总租金</td><td>日租金 × 本次天数，四舍五入到分。60 天续 30 天为 12 月 2 日至 31 日，¥1.50。90 天（含已续 30 天）再续 1 天为次年 1 月 1 日，¥0.05。</td></tr>
+        <tr><td>确认续租</td><td>按试算结果进入模拟支付或先模拟签约。提交前重新核对计划。待生成或原单已完结时不允许重复提交。点击「模拟生成新单」后可查看新单详情。</td></tr>
+        </tbody></table></div></div>
+        <div class="prd-section"><div class="prd-section-title">5. 评审说明</div>
+        <p>根据支付宝技术支持答复整理，适用于个人主动续租。拖动分隔条或按左右键调整宽度，双击复位。窄屏说明在原型下方。刷新恢复初始演示。</p>
+        <div class="tbd-box"><strong>演示假设与待联调项</strong>1 月按 30 天。80 天续 20 天时，本次 20 天整笔转新单，原单保留 80 天。实际分配、新单再次续租时的天数起点、渠道期数生成方式及签约、支付、建单与原单完结时序待联调。未接入真实订单或支付服务。</div></div>`;
       }
 
       function getPaySheetPrdHtml() {
@@ -2341,7 +2450,7 @@
           <div class="prd-section">
             <div class="prd-section-title">1. 收银台目标</div>
             <div class="prd-goal-box">
-              用户点击有效「确认续租」后拉起<strong>模拟支付宝收银台</strong>。普通追加付款成功后更新有效续租；触发新单时付款成功仅标记“已支付，待生成续租订单”，实际创建后才显示已生成。关闭取消不产生支付记录，未对接真实支付。
+              原单展期直接进入支付，关联续租新单模拟签约后进入<strong>模拟支付宝收银台</strong>。普通追加付款成功后更新有效续租；触发新单时付款成功仅标记“已支付，待生成续租订单”，实际创建后才显示已生成。关闭取消不产生支付记录，未对接真实支付。
             </div>
           </div>
 
@@ -2397,7 +2506,7 @@
             <div class="prd-subcard">
               <h4>① 点击「极速付款」（支付成功）</h4>
               <ul class="prd-list">
-                <li>普通追加更新本订单有效租期及后续开始日；新单场景新增“已支付，待生成续租订单”，展示计划生成日，等待订单服务事件。</li>
+                <li>普通追加更新本订单有效租期及后续开始日；新单场景新增“已支付，待生成续租订单”，展示计划开始日，等待订单服务事件。</li>
                 <li>关闭收银台并提供「查看记录」。只有创建成功后才出现“查看续租订单”；取消支付不新增记录。确认付款前重新核对累计、日期与金额，变化时要求重新确认。</li>
               </ul>
             </div>
@@ -2413,14 +2522,14 @@
       }
 
       function getRecordsPagePrdHtml() {
-        return '<div class="prd-section"><div class="prd-section-title">续租记录</div><p>按发起顺序展示本订单有效记录：时长、约定起止日、支付金额、发起时间。卡片顶部不展示已支付、原订单追加续租等状态文案。待生成新单时保留卡片底部的计划生成日；实际生成后才出现查看入口，内部状态继续用于交互判断。空状态为暂无续租记录。</p><p>新单时长、金额、日期均使用付款时快照；切换选择不改变记录。取消支付不新增记录；一次模拟支付只消费一次，避免重复累计。新单未生成不提供虚假订单详情。</p><p>点击外层“模拟生成新单”使待生成记录更新为已生成，同时原单完结；这是服务事件演示。新单详情只读，关闭回到原记录，返回按钮可回主动续租页。生产中生成失败不得标为已生成。</p></div>';
+        return '<div class="prd-section"><div class="prd-section-title">续租记录</div><p>按发起顺序展示本订单有效记录：时长、约定起止日、支付金额、发起时间。卡片顶部不展示已支付、原订单追加续租等状态文案。待生成新单时保留卡片底部的计划开始日；实际生成后才出现查看入口，内部状态继续用于交互判断。空状态为暂无续租记录。</p><p>新单时长、金额、日期均使用付款时快照；切换选择不改变记录。取消支付不新增记录；一次模拟支付只消费一次，避免重复累计。新单未生成不提供虚假订单详情。</p><p>点击外层“模拟生成新单”使待生成记录更新为已生成，同时原单完结；这是服务事件演示。新单详情只读，关闭回到原记录，返回按钮可回主动续租页。生产中生成失败不得标为已生成。</p></div>';
       }
 
       function renderPrdPanel() {
         if (state.activeDialog) {
-          els.prdPanelTitle.textContent = state.activeDialog === 'calculation' ? '租期累计说明 PRD' : state.activeDialog === 'order' ? '续租订单 PRD' : '跨界规则待确认';
+          els.prdPanelTitle.textContent = state.activeDialog === 'calculation' ? '租期累计说明 PRD' : state.activeDialog === 'order' ? '续租订单 PRD' : '重新签约 PRD';
           els.prdViewBadge.textContent = '弹窗 PRD'; els.prdViewBadge.className = 'prd-view-badge modal';
-          els.prdContent.innerHTML = state.activeDialog === 'calculation' ? '<div class="prd-section"><div class="prd-section-title">累计构成</div><p>采用窄版紧凑弹窗，仅展示当前订单原租期、去重后的已生效续租、本次选择和合计，不重复展示公式和新单提示。历史明细可滚动；它是约定租期，不是已使用天数。关闭按钮、我知道了、遮罩或Escape均关闭并恢复焦点。待生成或已生成新单的记录不重复累计到原单。</p></div>' : state.activeDialog === 'order' ? '<div class="prd-section"><div class="prd-section-title">已生成续租订单</div><p>仅在新单实际生成后允许查看。只读展示本次续租时长、约定起止日期和模拟支付金额，不对接真实订单。原单完结后不在该入口继续付款，新单再续租的累计起点仍待确认。</p></div>' : '<div class="prd-section"><div class="prd-section-title">跨界但原单未满90天</div><p>累计超过90天仍显示提醒；不足90天的剩余天数如何分配尚未确认，因此只允许查看累计说明，不模拟未确认的账单或拆分结果。可用原60天＋历史30天＋本次20天演示已确认流程。</p></div>';
+          els.prdContent.innerHTML = state.activeDialog === 'calculation' ? '<div class="prd-section"><div class="prd-section-title">累计构成</div><p>采用窄版紧凑弹窗，展示当前订单原租期、已生效展期、本次时长与合计，并列出若追加至原单的预计期数。历史明细可滚动；它是约定租期，不是已使用天数。关闭按钮、我知道了、遮罩或Escape均关闭并恢复焦点。待生成或已生成新单的记录不重复累计到原单。</p></div>' : state.activeDialog === 'order' ? '<div class="prd-section"><div class="prd-section-title">已生成续租订单</div><p>仅在新单实际生成后允许查看。只读展示本次续租时长、约定起止日期和模拟支付金额，不对接真实订单。原单完结后不在该入口继续付款，新单再续租的累计起点仍待确认。</p></div>' : '<div class="prd-section"><div class="prd-section-title">关联续租订单 · RELET</div><p>'+state.signing.reason+'，整笔 '+state.signing.days+' 天转新单，新单独立计 '+state.signing.addPeriods+' 期。原单不追加。新单关联首笔订单，需重新签约。</p><p>本次仅模拟签约。点击「模拟签约并继续」核对试算并进入模拟收银台，关闭或取消不产生扣款、展期或新订单。实际签约和建单时序待联调。</p></div>';
         } else if (state.isPaySheetOpen) {
           els.prdPanelTitle.textContent = '支付宝收银台 PRD';
           els.prdViewBadge.textContent = '收银台 PRD';
@@ -2430,7 +2539,7 @@
           els.prdPanelTitle.textContent = '主动续租页 PRD';
           els.prdViewBadge.textContent = '页面 PRD';
           els.prdViewBadge.className = 'prd-view-badge page';
-          els.prdContent.innerHTML = getRenewalPagePrdHtml();
+          els.prdContent.innerHTML = getRenewalPagePrdHtml();updateVerdict(state.validDays?buildQuote():null);
         } else {
           els.prdPanelTitle.textContent = '续租记录页 PRD';
           els.prdViewBadge.textContent = '页面 PRD';
@@ -2446,33 +2555,50 @@
         dialogReturnFocus = document.activeElement;
         const dialog = document.getElementById('calculationDialog'), body = document.getElementById('calculationBody');
         state.activeDialog = kind;
-        document.getElementById('calculationTitle').textContent = kind === 'order' ? '续租订单' : kind === 'policy' ? '累计跨界规则待确认' : '租期累计说明';
-        if (kind === 'order') {
+        document.getElementById('calculationTitle').textContent = kind === 'order' ? '续租订单' : kind === 'sign' ? '确认续租新订单' : '租期累计说明';
+        $('btnConfirmCalculation').textContent=kind==='sign'?'模拟签约并继续':'我知道了';
+        if(kind==='sign'){
+          const q=state.signing;
+          body.innerHTML='<div class="calc-sign">本次续租需重新签约。原设备继续使用，无需重新收货。</div><div class="calc-row"><span>续租时长</span><strong>'+durationLabel(q.days)+'</strong></div><div class="calc-row"><span>新单期数</span><strong>'+q.addPeriods+'期</strong></div><div class="calc-row"><span>租期</span><strong>'+q.startDate+' 至 '+q.endDate+'</strong></div><div class="calc-total"><span>续租总租金</span><strong>¥'+q.fee+'</strong></div><p class="calc-note">仅演示签约流程，不产生真实合同或扣款。</p>';
+        } else if (kind === 'order') {
           const r = state.records.find(r => r.id === recordId && r.status === 'generated');
           if (!r) { state.activeDialog = null; return; }
-          body.innerHTML = '<div class="calc-row"><span>订单状态</span><strong>已生成续租订单</strong></div><div class="calc-row"><span>续租时长</span><strong>'+durationLabel(r.days)+'</strong></div><div class="calc-date">'+r.startDate+' ～ '+r.endDate+'</div><div class="calc-row"><span>续租金额</span><strong>¥'+r.fee+'</strong></div><p class="calc-note">来自原订单的本次续租，仅演示订单服务创建成功后的只读结果。</p>';
+          body.innerHTML = '<div class="calc-row"><span>订单状态</span><strong>已生成续租订单</strong></div><div class="calc-row"><span>续租时长</span><strong>'+durationLabel(r.days)+'</strong></div><div class="calc-date">'+r.startDate+' ～ '+r.endDate+'</div><div class="calc-row"><span>续租金额</span><strong>¥'+r.fee+'</strong></div><p class="calc-note">续租单号 DEMO-R001 · 关联首单 DEMO-001<br>新单独立计 '+r.addPeriods+' 期，租期开始时自动确认收货。</p>';
         } else {
           const quote = buildQuote(), rows = effectiveRenewals();
-          body.innerHTML = '<div class="calc-row"><span>原订单租期</span><strong>'+state.originalDays+'天</strong></div><div class="calc-row"><span>已生效续租（'+rows.length+'次）</span><strong>'+quote.historyDays+'天</strong></div>' + rows.map(r => '<div class="calc-note">'+r.startDate+' ～ '+r.endDate+' · 续租'+durationLabel(r.days)+'</div>').join('') + '<div class="calc-row"><span>本次续租</span><strong>'+quote.days+'天</strong></div><div class="calc-total"><span>续租后本订单累计</span><strong>'+quote.totalDays+'天</strong></div>' + (kind === 'policy' ? '<p class="calc-policy-note">剩余天数的分配方式待确认，本演示暂不提交该场景。</p>' : '');
+          body.innerHTML = '<div class="calc-row"><span>原订单租期</span><strong>'+state.originalDays+'天</strong></div><div class="calc-row"><span>已生效续租（'+rows.length+'次）</span><strong>'+quote.historyDays+'天</strong></div>' + rows.map(r => '<div class="calc-note">'+r.startDate+' ～ '+r.endDate+' · 续租'+durationLabel(r.days)+'</div>').join('') + '<div class="calc-row"><span>本次续租</span><strong>'+quote.days+'天</strong></div><div class="calc-total"><span>续租后累计租期</span><strong>'+quote.totalDays+'天</strong></div>' + '<div class="calc-note">若在原单追加：已有 '+quote.priorPeriods+' 期，本次新增 '+quote.addPeriods+' 期，共 '+quote.totalPeriods+' 期。</div>';
         }
         dialog.hidden = false; renderPrdPanel(); document.getElementById('btnCloseCalculation').focus();
       }
       function closeCalculation(refresh = true) {
         document.getElementById('calculationDialog').hidden = true;
-        const wasOpen = Boolean(state.activeDialog); state.activeDialog = null;
-        if (wasOpen && dialogReturnFocus && dialogReturnFocus.isConnected) dialogReturnFocus.focus();
+        const wasOpen = Boolean(state.activeDialog); state.activeDialog = null;state.signing=null;
+        if (wasOpen && dialogReturnFocus && dialogReturnFocus.isConnected) dialogReturnFocus.focus({preventScroll:true});
         if (refresh && wasOpen) renderPrdPanel();
       }
       document.getElementById('btnCalculation').addEventListener('click', () => { if(state.validDays) openCalculation(); });
       document.getElementById('btnCloseCalculation').addEventListener('click', () => closeCalculation());
-      document.getElementById('btnConfirmCalculation').addEventListener('click', () => closeCalculation());
+      $('btnConfirmCalculation').addEventListener('click',()=>{
+        if(state.activeDialog!=='sign'){closeCalculation();return}
+        const signed=state.signing;closeCalculation(false);
+        if(signed.signature!==buildQuote().signature){renderPrdPanel();showToast('续租方案已变更，请重新确认');return}
+        openPaySheet(signed);
+      });
       document.getElementById('calculationDialog').addEventListener('click', e => {if(e.target.id === 'calculationDialog') closeCalculation();});
       document.getElementById('calculationDialog').addEventListener('keydown', e => {
         if(e.key === 'Escape') {e.preventDefault();closeCalculation();}
         if(e.key === 'Tab') {e.preventDefault(); const close=document.getElementById('btnCloseCalculation'),confirm=document.getElementById('btnConfirmCalculation');(document.activeElement===close?confirm:close).focus();}
       });
       document.getElementById('historyTermSelect').addEventListener('change', resetOrderScenario);
-      document.getElementById('btnResetOrder').addEventListener('click', resetOrderScenario);
+      $('btnResetOrder').onclick=()=>resetOrderScenario(state.initialDays);
+      $('sampleList').innerHTML=presets.map(([name,o,h,p,d],i)=>'<button class="sample-pick" data-sample="'+i+'">'+name+'<small>'+(o+h)+'天 · '+p+'期　续 '+d+'天</small></button>').join('');
+      presets.forEach(([name],i)=>$('smallSample').add(new Option(name,i)));
+      $('smallSample').onchange=e=>selectSample(Number(e.target.value));
+      document.addEventListener('click',e=>{const b=e.target.closest('[data-sample]');if(b)selectSample(Number(b.dataset.sample))});
+      $('beforePeriods').onchange=()=>resetOrderScenario(state.validDays||20);
+      $('addedPeriods').onchange=()=>{closeCalculation(false);closePaySheet(false);renderRenewalPage();renderPrdPanel()};
+      document.addEventListener('keydown',e=>{if(e.key==='Escape'&&state.isPaySheetOpen){handleCancelPay();els.btnSubmitRenewal.focus()}});
+
       document.getElementById('btnGenerateOrder').addEventListener('click', () => {
         const pending = pendingNewOrder(); if(!pending) return;
         pending.status = 'generated'; state.orderClosed = true; closePaySheet(false);
@@ -2484,7 +2610,7 @@
       // 1. 场景切换
       [els.btnScenarioWithTiers, els.btnScenarioNoTiers].forEach((btn) => {
         btn.addEventListener('click', () => {
-          state.scenario = btn.dataset.scenario;
+          if(state.orderClosed||pendingNewOrder()){showToast('请重置演示后切换档位');return}closeCalculation(false);closePaySheet(false);state.scenario = btn.dataset.scenario;
           if (state.scenario === 'withTiers') {
             state.selectedMode = 'tier';
             state.selectedTierDays = 3;
@@ -2494,7 +2620,7 @@
           if (state.activePage !== 'renewal') {
             switchPage('renewal');
           }
-          renderRenewalPage();
+          renderRenewalPage();renderPrdPanel();
         });
       });
 
@@ -2549,8 +2675,8 @@
       els.mpStarBtn.addEventListener('click', () => showToast('已收藏「雕马闪租」小程序'));
       els.floatingCsBtn.addEventListener('click', () => showToast('在线客服服务时间：09:00-22:00，点击转人工'));
 
-      // 6. 确认续租 -> 直接调起支付宝收银台
-      els.btnSubmitRenewal.addEventListener('click', openPaySheet);
+      // 6. 确认续租 -> 按试算结果分流签约及支付
+      els.btnSubmitRenewal.addEventListener('click', () => openPaySheet());
 
       els.payChangeMethodBtn.addEventListener('click', () => setPayMethodView(true));
       els.payMethodCard.addEventListener('click', () => setPayMethodView(true));
